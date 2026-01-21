@@ -1,0 +1,14 @@
+<?xml version="1.0"?>
+<iq:manifest xmlns:iq="http://www.garmin.com/xml/connectiq" version="3">
+    <iq:application entry="VariableIndexFieldApp" id="a3421bee7c3b4f328c5a1234567890ab" launcherIcon="@Drawables.LauncherIcon" minApiLevel="3.1.0" name="@Strings.AppName" type="datafield" version="1.1.0">
+        <iq:products>
+            <iq:product id="edge840"/>
+        </iq:products>
+        <iq:permissions>
+        </iq:permissions>
+        <iq:languages>
+            <iq:language>eng</iq:language>
+        </iq:languages>
+        <iq:barrels/>
+    </iq:application>
+</iq:manifest>
