@@ -1,0 +1,12 @@
+# Build output
+bin/
+
+# IDE and editor files
+.vscode/
+*.swp
+*.swo
+.DS_Store
+
+# Backup files
+*.bak
+*~
